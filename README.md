@@ -47,12 +47,3 @@ Halo! 👋 Saya **Wira**, mahasiswa yang senang mengubah ide sederhana menjadi a
 
 > ⚡ *"Belajar sedikit demi sedikit, yang penting konsisten."*
 
-## 🛠️ Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,git,github,vscode" alt="Tech stack">
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b00ff,100:ff00cc&height=120&section=footer" width="100%" alt="Footer">
