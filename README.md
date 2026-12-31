@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.jpeg.jpeg" width="100%" alt="Banner Soft Computing - Wira Arkiang">
+<img src="banner-animasi.svg" width="100%" alt="Banner Soft Computing - Wira Arkiang">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=B266FF&center=true&vCenter=true&width=700&lines=%F0%9F%91%8B+Halo%2C+selamat+datang!;%F0%9F%8E%93+Mahasiswa+Informatika+AKPRIND;%F0%9F%92%BB+Suka+membuat+aplikasi+web;%F0%9F%9A%80+Terus+belajar+dan+berkembang" alt="Teks animasi">
 
 <br><br>
