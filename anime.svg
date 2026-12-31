@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 230" width="240" height="230">
+<style>
+.f{animation:f 3s ease-in-out infinite}
+.e{transform-origin:120px 110px;animation:b 4s infinite}
+.s{animation:s 1.6s ease-in-out infinite;fill:#ffd84d}
+@keyframes f{50%{transform:translateY(-8px)}}
+@keyframes b{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes s{50%{opacity:.15}}
+</style>
+<path class="s" d="M30 40l5 12 12 5-12 5-5 12-5-12-12-5 12-5z"/>
+<path class="s" style="animation-delay:.8s" d="M205 70l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/>
+<g class="f">
+<path d="M55 120Q45 25 120 22Q195 25 185 120L190 160Q165 150 160 125H80Q75 150 50 160Z" fill="#5b2bd6"/>
+<path d="M75 200Q80 150 120 150Q160 150 165 200Z" fill="#ff4fc3"/>
+<ellipse cx="120" cy="105" rx="52" ry="50" fill="#ffe0cc"/>
+<path d="M66 100Q62 40 122 40Q180 42 175 100Q160 85 152 65Q145 85 125 90L130 70Q105 95 66 100Z" fill="#7b46f0"/>
+<g class="e">
+<ellipse cx="99" cy="110" rx="9" ry="12" fill="#2a1760"/>
+<ellipse cx="141" cy="110" rx="9" ry="12" fill="#2a1760"/>
+<circle cx="102" cy="105" r="3.5" fill="#fff"/>
+<circle cx="144" cy="105" r="3.5" fill="#fff"/>
+</g>
+<ellipse cx="85" cy="128" rx="9" ry="5" fill="#ff8fa3" opacity=".7"/>
+<ellipse cx="155" cy="128" rx="9" ry="5" fill="#ff8fa3" opacity=".7"/>
+<path d="M111 133q9 9 18 0" stroke="#8a2d4a" stroke-width="3" fill="none" stroke-linecap="round"/>
+</g>
+<rect x="65" y="170" width="110" height="48" rx="7" fill="#c9cbe0"/>
+<circle class="s" cx="120" cy="194" r="7"/>
+<rect x="45" y="216" width="150" height="8" rx="4" fill="#8f92ad"/>
+</svg>
