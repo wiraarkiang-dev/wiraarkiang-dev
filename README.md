@@ -16,8 +16,6 @@
 
 ## 👨‍🚀 About Me
 
-Halo! 👋 Saya **Wira**, mahasiswa yang senang mengubah ide sederhana menjadi aplikasi web yang berguna.
-
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -26,24 +24,5 @@ Halo! 👋 Saya **Wira**, mahasiswa yang senang mengubah ide sederhana menjadi a
       <b>Universitas AKPRIND Indonesia</b><br>
       Yogyakarta
     </td>
-    <td width="50%" valign="top">
-      <h3>🔭 Proyek Saat Ini</h3>
-      <b>Aplikasi keuangan harian</b><br>
-      untuk mencatat pemasukan dan pengeluaran
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌱 Sedang Dipelajari</h3>
-      Pemrograman web<br>
-      dan pengelolaan database
-    </td>
-    <td width="50%" valign="top">
-      <h3>🤝 Kolaborasi</h3>
-      Terbuka untuk proyek bersama
-    </td>
-  </tr>
-</table>
-
-> ⚡ *"Belajar sedikit demi sedikit, yang penting konsisten."*
+    
 
