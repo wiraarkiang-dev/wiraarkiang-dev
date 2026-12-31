@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b00ff,100:b266ff&height=250&section=header&text=Wira%20Arkiang&fontSize=60&fontColor=ffffff&animation=fadeIn" width="100%" alt="Banner">
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:2b00ff,100:ff00cc&height=300&section=header&text=Wira%20Arkiang&fontSize=70&fontColor=ffffff&animation=twinkling&stroke=b266ff&strokeWidth=2&desc=Informatics%20Student%20%7C%20Web%20Developer&descSize=20&descAlignY=70" width="100%" alt="Banner">
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=8A2BE2&center=true&vCenter=true&width=600&lines=Halo%2C+selamat+datang+di+profilku!;Mahasiswa+Informatika;Suka+membuat+aplikasi+web" alt="Teks animasi">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=B266FF&center=true&vCenter=true&width=700&lines=%F0%9F%91%8B+Halo%2C+selamat+datang!;%F0%9F%8E%93+Mahasiswa+Informatika+AKPRIND;%F0%9F%92%BB+Suka+membuat+aplikasi+web;%F0%9F%9A%80+Terus+belajar+dan+berkembang" alt="Teks animasi">
 
 <br><br>
 
@@ -30,7 +30,7 @@ Halo! 👋 Saya **Wira**, mahasiswa yang senang mengubah ide sederhana menjadi a
     <td width="50%" valign="top">
       <h3>🔭 Proyek Saat Ini</h3>
       <b>Aplikasi keuangan harian</b><br>
-      untuk mencatat pemasukan dan pengeluaran dengan mudah
+      untuk mencatat pemasukan dan pengeluaran
     </td>
   </tr>
   <tr>
@@ -41,15 +41,23 @@ Halo! 👋 Saya **Wira**, mahasiswa yang senang mengubah ide sederhana menjadi a
     </td>
     <td width="50%" valign="top">
       <h3>🤝 Kolaborasi</h3>
-      Terbuka untuk proyek bersama<br>
-      📫 <a href="mailto:wiraarkiang@gmail.com">wiraarkiang@gmail.com</a>
+      Terbuka untuk proyek bersama
     </td>
   </tr>
 </table>
 
 > ⚡ *"Belajar sedikit demi sedikit, yang penting konsisten."*
+
 ## 🛠️ Tech Stack
+
+<div align="center">
 
 <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,git,github,vscode" alt="Tech stack">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b00ff,100:b266ff&height=120&section=footer" width="100%" alt="Footer">
+## 🐍 Contribution Snake
+
+<img src="https://raw.githubusercontent.com/GANTI-USERNAME/GANTI-USERNAME/output/snake.svg" width="100%" alt="Snake">
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b00ff,100:ff00cc&height=120&section=footer" width="100%" alt="Footer">
